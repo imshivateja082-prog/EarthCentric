@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 80" width="260" height="80">
+  <!-- Pill background -->
+  <rect x="2" y="2" width="256" height="76" rx="20" ry="20" fill="white" filter="url(#shadow)"/>
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.12)"/>
+    </filter>
+  </defs>
+  <!-- Text: Earth Centric -->
+  <text x="22" y="52" font-family="'Georgia', 'Times New Roman', serif" font-weight="bold" font-size="30" fill="#0F5D3E" letter-spacing="-0.5">Earth Centric</text>
+  <!-- Leaf cluster top-right -->
+  <!-- Big leaf -->
+  <ellipse cx="228" cy="22" rx="16" ry="9" fill="#1a7a52" transform="rotate(-35 228 22)"/>
+  <!-- Medium leaf -->
+  <ellipse cx="242" cy="16" rx="13" ry="7" fill="#22C55E" transform="rotate(-55 242 16)"/>
+  <!-- Small accent leaf -->
+  <ellipse cx="218" cy="15" rx="9" ry="5" fill="#0F5D3E" transform="rotate(-20 218 15)"/>
+</svg>
